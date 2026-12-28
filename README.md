@@ -61,6 +61,11 @@ I publish my apps through [Misha Software Solutions](https://mishasoftwaresoluti
 
 An interactive explorer for the Mandelbrot set. I used Metal to render the fractal on the GPU so people can pan across its boundary and zoom in to uncover finer patterns.
 
+<p align="center">
+  <img src="assets/mandelbrot/mandel1.png" alt="Mandelbrot Trot screenshot 1" width="250">
+  <img src="assets/mandelbrot/mandel2.png" alt="Mandelbrot Trot screenshot 2" width="250">
+</p>
+
 ### [Tigers & Goats](https://apps.apple.com/us/app/tigers-goats/id1599385271)
 
 A two-player strategy game where the tigers hunt and the goats try to trap them. Players can design custom boards with obstacles and compete on Game Center leaderboards. The game runs on iPhone, iPad, Mac, Apple Vision Pro, and Apple TV. I also have a recently released Android version.
