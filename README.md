@@ -60,6 +60,10 @@ An interactive explorer for the Mandelbrot set. I used Metal to render the fract
 
 A two-player strategy game where the tigers hunt and the goats try to trap them. Players can design custom boards with obstacles and compete on Game Center leaderboards. The game runs on iPhone, iPad, Mac, Apple Vision Pro, and Apple TV. I also have a recently released Android version.
 
+<p align="center">
+  <img src="assets/tigers_and_goats/mac.png" alt="Tigers &amp; Goats running on macOS" width="800">
+</p>
+
 ### [Find My Car: Tap, Select, Go](https://apps.apple.com/us/app/find-my-car-tap-select-go/id6457022457)
 
 Drivers can save a parking spot, record the garage level, and get walking directions back to the car. A Live Activity keeps parking information visible on the Lock Screen.
