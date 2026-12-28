@@ -35,29 +35,18 @@ I got interested in iOS development back in 2013 and taught myself how to write 
 
 My primary focus at ParkMobile has been the iPhone app that drivers use to pay for parking and manage their parking sessions. Since 2014, I have worked on lots of features and enhancements to this app - including re-writing a version of the entire app from scratch with my own designs using SwiftUI and adding support for Apple Watch. Some sample projects are listed below.
 
-### Worked on a Find my car feature - this added a parked car to the Mapbox map and allowed the user to tap it to return to the vehicle location
-
-### We got taken over by EasyPark and I worked on a complete overhaul of the app and the map experience to use Mapbox. I moved to the discovery team within Arrive where we focus on the map and search UX
-
-### Added parking availability to the app - using data provided by INRIX and more recently Parkopedia 
-
-### Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I also ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract.
-
-### Spent about 2 years on the testing side as an SDET. Learned how to write UI Tests and fully automated our iOS regression cycle to enable a bi-weekly release cadence
-
-### Created a POC app to include the Streetline SDK to automatically detect when the vehicle gets parked
-
-### Complete automation of the release process using automated testing and build uploads via Xcode Server. By this time we were managing 15 different apps - most of them white-label apps for cities who needed their own branding and some custom features.
-
-### Redesign of the map experience to show zone number inside map annotations
-
-### Added biometric authentication (touch ID) to the app
-
-### Worked on taking ownership of the ParkNow app to add reservations to the app
-
-### Addition of various payment methods in the app - Visa Checkout, MasterPass and Apple Pay
-
-### In car demo project for BMW - we showed this off during CES 2015 
+- Worked on a Find my car feature - this added a parked car to the Mapbox map and allowed the user to tap it to return to the vehicle location
+- We got taken over by EasyPark and I worked on a complete overhaul of the app and the map experience to use Mapbox. I moved to the discovery team within Arrive where we focus on the map and search UX
+- Added parking availability to the app - using data provided by INRIX and more recently Parkopedia
+- Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I also ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract.
+- Spent about 2 years on the testing side as an SDET. Learned how to write UI Tests and fully automated our iOS regression cycle to enable a bi-weekly release cadence
+- Created a POC app to include the Streetline SDK to automatically detect when the vehicle gets parked
+- Complete automation of the release process using automated testing and build uploads via Xcode Server. By this time we were managing 15 different apps - most of them white-label apps for cities who needed their own branding and some custom features.
+- Redesign of the map experience to show zone number inside map annotations
+- Added biometric authentication (touch ID) to the app
+- Worked on taking ownership of the ParkNow app to add reservations to the app
+- Addition of various payment methods in the app - Visa Checkout, MasterPass and Apple Pay
+- In car demo project for BMW - we showed this off during CES 2015
 
 ## Personal projects
 
