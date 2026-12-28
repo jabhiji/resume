@@ -64,6 +64,7 @@ An interactive explorer for the Mandelbrot set. I used Metal to render the fract
 <p align="center">
   <img src="assets/mandelbrot/mandel1.png" alt="Mandelbrot Trot screenshot 1" width="250">
   <img src="assets/mandelbrot/mandel2.png" alt="Mandelbrot Trot screenshot 2" width="250">
+  <img src="assets/mandelbrot/mandel3.png" alt="Mandelbrot Trot screenshot 3" width="250">
 </p>
 
 ### [Tigers & Goats](https://apps.apple.com/us/app/tigers-goats/id1599385271)
