@@ -1,6 +1,6 @@
 # Abhijit Joshi
 
-iOS engineer since 2014, based in Atlanta, GA. I work mainly with Swift although I've dabbled in a lot of other languages in the past including QBASIC, Fortran, C++, JavaScript and HTML5/CSS, Python to name a few. These days, I mainly think of myself as a mobile app developer and recently published my first Android app to the Play Store. Over the last year, things have changed quite significantly because of AI coding agents like Codex and Claude - both of which I now use heavily in my work.
+Senior iOS engineer based in Atlanta, GA. I work mainly with Swift although I've dabbled in a lot of other languages in the past including QBASIC, Fortran, C++, JavaScript and HTML5/CSS, Python to name a few. These days, I mainly think of myself as a mobile app developer. Over the last year, things have changed quite significantly because of AI coding agents like Codex and Claude - both of which I now use heavily in my work.
 
 **iOS Developer** · [LinkedIn](https://www.linkedin.com/in/abhijit-joshi-9140702ab/) · [GitHub](https://github.com/jabhiji) · [Joshi’s Corner](https://joshiscorner.com/index.html)
 
@@ -14,7 +14,7 @@ I enjoy turning math into something you can play with. In Mandelbrot Trot, for e
 
 My journey has been rather different than most software developers - prior to full-time software development, I was mainly a researcher in Computational Fluid Dynamics (CFD). I earned my M.Tech in Mechanical Engineering from the Indian Institute of Technology Bombay (IITB) and my Ph.D. in Mechanical Engineering from Clemson University. I decided to specialize in CFD using advanced lattice Boltzmann methods. Spent about 10 years in academia doing research and applying LBM to various challenging problems.
 
-I got interested in iOS development back in 2013 and taught myself how to write simple games and publish them to the App Store. I started working on ParkMobile’s iOS app in 2014. Mobile app development has been an absolutely amazing journey and I've learned so much about what makes a good product that people actually use everyday. Alongside my work at ParkMobile, I continue to build and publish my own apps through Misha Software Solutions. 
+I got interested in iOS development back in 2013 and taught myself how to write simple games and publish them to the App Store. I started working at ParkMobile in 2014. Mobile app development has been an absolutely amazing journey and I've learned so much about what makes a good product that people actually use everyday. Alongside my work at ParkMobile, I continue to build and publish my own apps through Misha Software Solutions. 
 
 
 ## Skills
@@ -23,7 +23,7 @@ I got interested in iOS development back in 2013 and taught myself how to write 
 
 **Software delivery** — iOS testing, automation, continuous integration and delivery (CI/CD)
 
-**Graphics and parallel computing** — Metal, CUDA, OpenCL
+**Graphics and parallel computing** — Metal, CUDA
 
 **Scientific computing** — C, C++, Fortran, computational fluid dynamics (CFD)
 
@@ -33,7 +33,31 @@ I got interested in iOS development back in 2013 and taught myself how to write 
 
 **iOS Developer** · Started in 2014
 
-My primary focus at ParkMobile has been the iPhone app that drivers use to pay for parking and manage their parking sessions.
+My primary focus at ParkMobile has been the iPhone app that drivers use to pay for parking and manage their parking sessions. Since 2014, I have worked on lots of features and enhancements to this app - including re-writing a version of the entire app from scratch with my own designs using SwiftUI and adding support for Apple Watch. Some sample projects are listed below.
+
+### Worked on a Find my car feature - this added a parked car to the Mapbox map and allowed the user to tap it to return to the vehicle location
+
+### We got taken over by EasyPark and I worked on a complete overhaul of the app and the map experience to use Mapbox. I moved to the discovery team within Arrive where we focus on the map and search UX
+
+### Added parking availability to the app - using data provided by INRIX and more recently Parkopedia 
+
+### Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I also ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract.
+
+### Spent about 2 years on the testing side as an SDET. Learned how to write UI Tests and fully automated our iOS regression cycle to enable a bi-weekly release cadence
+
+### Created a POC app to include the Streetline SDK to automatically detect when the vehicle gets parked
+
+### Complete automation of the release process using automated testing and build uploads via Xcode Server. By this time we were managing 15 different apps - most of them white-label apps for cities who needed their own branding and some custom features.
+
+### Redesign of the map experience to show zone number inside map annotations
+
+### Added biometric authentication (touch ID) to the app
+
+### Worked on taking ownership of the ParkNow app to add reservations to the app
+
+### Addition of various payment methods in the app - Visa Checkout, MasterPass and Apple Pay
+
+### In car demo project for BMW - we showed this off during CES 2015 
 
 ## Personal projects
 
@@ -45,7 +69,7 @@ An interactive explorer for the Mandelbrot set. I used Metal to render the fract
 
 ### [Tigers & Goats](https://apps.apple.com/us/app/tigers-goats/id1599385271)
 
-A two-player strategy game where the tigers hunt and the goats try to trap them. Players can design custom boards with obstacles and compete on Game Center leaderboards. The game runs on iPhone, iPad, Mac, Apple Vision Pro, and Apple TV.
+A two-player strategy game where the tigers hunt and the goats try to trap them. Players can design custom boards with obstacles and compete on Game Center leaderboards. The game runs on iPhone, iPad, Mac, Apple Vision Pro, and Apple TV. I also have a recently released Android version.
 
 ### [Find My Car: Tap, Select, Go](https://apps.apple.com/us/app/find-my-car-tap-select-go/id6457022457)
 
