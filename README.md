@@ -33,15 +33,13 @@ I got my first iPhone in 2010 (iPhone 4) and got interested in iOS development i
 
 **iOS Developer** · Started in 2014
 
-<p align="center">
-  <img src="assets/parkmobile/pm1.png" alt="ParkMobile iOS app screenshot 1" width="250">
-  <img src="assets/parkmobile/pm2.png" alt="ParkMobile iOS app screenshot 2" width="250">
-</p>
-
 My primary focus at ParkMobile has been the iPhone app that drivers use to pay for parking and manage their parking sessions. Since 2014, I have worked on lots of features and enhancements to this app - including re-writing a version of the entire app from scratch with my own designs using SwiftUI and adding support for Apple Watch. Some sample projects are listed below.
 
 - Worked on a Find my car feature - this automatically added a parked car pin to the Mapbox map and allowed the user to tap it to return to the vehicle location
 - ParkMobile got taken over by EasyPark and our team worked on a complete overhaul of the app and the map experience to use Mapbox instead of Apple Maps. I moved to the discovery team within Arrive where we focus on the map and search UX
+  <br>
+  <img src="assets/parkmobile/pm1.png" alt="ParkMobile iOS app screenshot 1" width="250">
+  <img src="assets/parkmobile/pm2.png" alt="ParkMobile iOS app screenshot 2" width="250">
 - Added parking availability to the map - using data provided by INRIX
 - Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract in 2022.
 - Spent about 2 years on the testing side as an SDET. Learned how to write UI Tests and fully automated our iOS regression cycle to enable a bi-weekly release cadence
