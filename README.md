@@ -31,7 +31,7 @@ I got my first iPhone in 2010 (iPhone 4) and got interested in iOS development i
 
 ### ParkMobile
 
-**iOS Developer** · Started in 2014
+**Senior iOS Engineer** · Started in 2014
 
 My primary focus at ParkMobile has been the iPhone app that drivers use to pay for parking and manage their parking sessions. Since 2014, I have worked on lots of features and enhancements to this app - including re-writing a version of the entire app from scratch with my own designs using SwiftUI and adding support for Apple Watch. Some sample projects are listed below.
 
@@ -51,7 +51,7 @@ My primary focus at ParkMobile has been the iPhone app that drivers use to pay f
 - Added biometric authentication (touch ID) to the app
 - Worked on taking ownership of the ParkNow app to add reservations to the app
 - Addition of various payment methods in the app - Visa Checkout, MasterPass and Apple Pay
-- In car demo project for BMW - we showed this off during CES 2015
+- In car parking demo project for BMW - we showed this off during CES 2015
 
 ## Personal projects
 
