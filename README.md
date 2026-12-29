@@ -42,7 +42,7 @@ My primary focus at ParkMobile has been the iPhone app that drivers use to pay f
   <img src="assets/parkmobile/pm2.png" alt="ParkMobile iOS app screenshot 2" width="250">
 - Added parking availability to the map - using data provided by INRIX
 - Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract in 2022.
-- Testing and regression became a bottleneck so I spent about 2 years on the testing side as an SDET. Learned how to write UI Tests and fully automated our iOS testing cycle to enable a bi-weekly release cadence
+- Testing and regression became a bottleneck so I spent about 2 years on the testing side as a Software Developer in Test (SDET). Learned how to write UI Tests and fully automated our iOS testing cycle to enable a bi-weekly release cadence
 - Created a POC app to include the Streetline SDK to automatically detect when the vehicle gets parked
 - Complete automation of the release process using Python scripts and fastlane and build uploads via Xcode Server. By this time we were managing 15 different apps - most of them white-label apps for cities who needed their own branding and some custom features.
 - Redesign of the map experience to show zone number inside map annotations. This was a hackathon project that subsequently got adopted by design and product and was released to production
