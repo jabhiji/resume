@@ -2,7 +2,7 @@
 
 Senior iOS engineer based in Atlanta, GA. I work mainly with Swift although I've dabbled in a lot of other languages in the past including QBASIC, Fortran, C++, JavaScript and HTML5/CSS, Python to name a few. These days, I mainly think of myself as a mobile app developer. In 2026, things have changed quite significantly because of AI coding agents like Codex and Claude - both of which I now use heavily in my work.
 
-**iOS Developer** · [LinkedIn](https://www.linkedin.com/in/abhijit-joshi-9140702ab/) · [GitHub](https://github.com/jabhiji) · [Joshi’s Corner](https://joshiscorner.com/index.html)
+[LinkedIn](https://www.linkedin.com/in/abhijit-joshi-9140702ab/) · [GitHub](https://github.com/jabhiji) · [Joshi’s Corner](https://joshiscorner.com/index.html)
 
 [About me](#about-me) · [Skills](#skills) · [ParkMobile](#parkmobile) · [Personal projects](#personal-projects)
 
