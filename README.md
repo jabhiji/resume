@@ -79,6 +79,14 @@ A two-player strategy game where the tigers hunt and the goats try to trap them.
 
 Drivers can save a parking spot, record the garage level, and get walking directions back to the car. A Live Activity keeps parking information visible on the Lock Screen.
 
+<p align="center">
+  <a href="assets/find_my_car/presentation.pdf">
+    <img src="assets/find_my_car/cover.png" alt="Find My Car — Walk back to where you parked. Open the full presentation (PDF)." width="800">
+  </a>
+  <br>
+  <a href="assets/find_my_car/presentation.pdf">View the full presentation (PDF, 12 MB)</a>
+</p>
+
 ### [Ze Speedometer](https://apps.apple.com/us/app/ze-speedometer/id6463465411)
 
 A travel dashboard that shows speed, altitude, and heading. A tap switches between miles and kilometers per hour.
