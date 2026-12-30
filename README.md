@@ -92,7 +92,11 @@ Drivers can save a parking spot, record the garage level, and get walking direct
 
 ### [Ze Speedometer](https://apps.apple.com/us/app/ze-speedometer/id6463465411)
 
-A travel dashboard that shows speed, altitude, and heading. A tap switches between miles and kilometers per hour.
+A travel dashboard that shows speed, altitude, and heading. A tap switches between miles and kilometers per hour. This can be used in a car, train, boat and also inside an airplane (in airplane mode). All it uses is location services.
+
+<p align="center">
+  <img src="assets/speedometer/speedometerDial.png" alt="Ze Speedometer showing the speed dial" width="250">
+</p>
 
 ### [Zbola](https://apps.apple.com/us/app/zbola/id1468555419)
 
