@@ -40,6 +40,7 @@ My primary focus at ParkMobile has been the iPhone app that drivers use to pay f
   <br>
   <img src="assets/parkmobile/pm1.png" alt="ParkMobile iOS app screenshot 1" width="250">
   <img src="assets/parkmobile/pm2.png" alt="ParkMobile iOS app screenshot 2" width="250">
+  <img src="assets/parkmobile/findMyCar.png" alt="ParkMobile iOS app screenshot 3" width="250">
 - Added parking availability to the map - using data provided by INRIX
 - Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract in 2022.
 - Testing and regression became a bottleneck so I spent about 2 years on the testing side as a Software Developer in Test (SDET). Learned how to write UI Tests and fully automated our iOS testing cycle to enable a bi-weekly release cadence
