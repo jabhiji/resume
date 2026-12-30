@@ -41,7 +41,6 @@ My primary focus at ParkMobile has been the iPhone app that drivers use to pay f
   <img src="assets/parkmobile/pm1.png" alt="ParkMobile iOS app screenshot 1" width="250">
   <img src="assets/parkmobile/pm2.png" alt="ParkMobile iOS app screenshot 2" width="250">
   <img src="assets/parkmobile/findMyCar.png" alt="ParkMobile iOS app screenshot 3" width="250">
-- Added parking availability to the map - using data provided by INRIX
 - Redesigned the entire iOS app to make it more modular and testable - this was an entirely personal project that I did on my own time to learn SwiftUI. I ended up making a fully functional companion Apple Watch app and this idea helped our sales team win a major contract in 2022.
 - Testing and regression became a bottleneck so I spent about 2 years on the testing side as a Software Developer in Test (SDET). Learned how to write UI Tests and fully automated our iOS testing cycle to enable a bi-weekly release cadence
 - Created a POC app to include the Streetline SDK to automatically detect when the vehicle gets parked
@@ -49,6 +48,9 @@ My primary focus at ParkMobile has been the iPhone app that drivers use to pay f
 - Redesign of the map experience to show zone number inside map annotations. This was a hackathon project that subsequently got adopted by design and product and was released to production
   <br>
   <img src="assets/parkmobile/zoneNumberOnPins.png" alt="ParkMobile map showing parking zone numbers inside the pins" width="250">
+- Added parking availability to the map - using data provided by INRIX. This was a feature we offerred on an older app version and has now been discontinued. Data was presented as colored overlays (MKPolyline) on top of Apple Maps. Our older pin style is also visible. 
+  <br>
+  <img src="assets/parkmobile/inrix.png" alt="ParkMobile map showing parking availability using INRIX data" width="250">
 - Added biometric authentication (touch ID) to the app
 - Worked on taking ownership of the ParkNow app to add reservations to the app
 - Addition of various payment methods in the app - Visa Checkout, MasterPass and Apple Pay
