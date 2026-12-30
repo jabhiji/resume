@@ -21,6 +21,8 @@ I got my first iPhone in 2010 (iPhone 4) and got interested in iOS development i
 
 **iOS development** — Swift, Objective-C, SwiftUI, Xcode
 
+**Android development** - Kotlin, Android Studio (Beginner)
+
 **Software delivery** — iOS testing, automation, continuous integration and delivery (CI/CD), Xcode Cloud
 
 **Graphics and parallel computing** — Metal, CUDA
@@ -101,3 +103,7 @@ A travel dashboard that shows speed, altitude, and heading. A tap switches betwe
 ### [Zbola](https://apps.apple.com/us/app/zbola/id1468555419)
 
 A golf game that turns the device into the controller. Players tilt it to guide the ball toward the hole.
+
+<p align="center">
+  <img src="assets/zbola/zbola.png" alt="Zbola tilt-controlled golf game" width="250">
+</p>
