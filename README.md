@@ -53,8 +53,8 @@ My primary focus at ParkMobile has been the iPhone app that drivers use to pay f
 - Added parking availability to the map - using data provided by INRIX. This was a feature we offerred on an older app version and has now been discontinued. Data was presented as colored overlays (MKPolyline) on top of Apple Maps. Our older pin style is also visible. 
   <br>
   <img src="assets/parkmobile/inrix.png" alt="ParkMobile map showing parking availability using INRIX data" width="250">
-- Added biometric authentication (touch ID) to the app
-- Worked on taking ownership of the ParkNow app to add reservations to the app
+- Added biometric authentication (touch ID) to the app. Eventually extended it to use Face ID when the iPhone X was released
+- Worked on taking ownership of the ParkNow app from BMW. This was the first time we added support for reservations although it was just limited to the city of San Francisco, CA
 - Addition of various payment methods in the app - Visa Checkout, MasterPass and Apple Pay
 - In car parking demo project for BMW - we showed this off during CES 2015
 
